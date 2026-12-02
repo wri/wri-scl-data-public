@@ -1,2 +1,9 @@
-﻿year,geo,value
-2024,WLD,8.1
+﻿year,geo,disagg,value
+2021,WLD,Total,59
+2023,WLD,Total,58
+2021,WLD,Tier 1: formal assessment,59
+2021,WLD,Tier 2: model-based estimate,22
+2021,WLD,Tier 3: data-limited,19
+2023,WLD,Tier 1: formal assessment,58
+2023,WLD,Tier 2: model-based estimate,19
+2023,WLD,Tier 3: data-limited,22

@@ -1,41 +1,31 @@
 ﻿year,geo,disagg,value
-2010,WLD,Total,2.6
-2011,WLD,Total,2.5
-2012,WLD,Total,2.6
-2013,WLD,Total,2.7
-2014,WLD,Total,2.9
-2015,WLD,Total,3.1
-2016,WLD,Total,2.9
-2017,WLD,Total,3.8
-2018,WLD,Total,3.8
-2019,WLD,Total,3.8
-2020,WLD,Total,3.4
-2021,WLD,Total,3.4
-2022,WLD,Total,3.6
-2010,WLD,Philantrophic funding,0.08
-2011,WLD,Philantrophic funding,0.09
-2012,WLD,Philantrophic funding,0.09
-2013,WLD,Philantrophic funding,0.1
-2014,WLD,Philantrophic funding,0.1
-2015,WLD,Philantrophic funding,0.13
-2016,WLD,Philantrophic funding,0.1
-2017,WLD,Philantrophic funding,0.1
-2018,WLD,Philantrophic funding,0.12
-2019,WLD,Philantrophic funding,0.15
-2020,WLD,Philantrophic funding,0.19
-2021,WLD,Philantrophic funding,0.22
-2022,WLD,Philantrophic funding,0.22
-2010,WLD,ODA disbursement,2.5
-2011,WLD,ODA disbursement,2.4
-2012,WLD,ODA disbursement,2.5
-2013,WLD,ODA disbursement,2.6
-2014,WLD,ODA disbursement,2.8
-2015,WLD,ODA disbursement,3
-2016,WLD,ODA disbursement,2.8
-2017,WLD,ODA disbursement,3.7
-2018,WLD,ODA disbursement,3.7
-2019,WLD,ODA disbursement,3.6
-2020,WLD,ODA disbursement,3.2
-2021,WLD,ODA disbursement,3.2
-2022,WLD,ODA disbursement,3.4
-2023,WLD,ODA disbursement,3.2
+2015,WLD,Total,605
+2016,WLD,Total,597
+2017,WLD,Total,609
+2018,WLD,Total,654
+2019,WLD,Total,727
+2020,WLD,Total,699
+2021,WLD,Total,1123
+2022,WLD,Total,865
+2023,WLD,Total,1050
+2024,WLD,Total,1473
+2015,WLD,ODA disbursement,408
+2016,WLD,ODA disbursement,464
+2017,WLD,ODA disbursement,478
+2018,WLD,ODA disbursement,477
+2019,WLD,ODA disbursement,542
+2020,WLD,ODA disbursement,474
+2021,WLD,ODA disbursement,878
+2022,WLD,ODA disbursement,551
+2023,WLD,ODA disbursement,688
+2024,WLD,ODA disbursement,1129
+2015,WLD,Foundation funding,197
+2016,WLD,Foundation funding,133
+2017,WLD,Foundation funding,131
+2018,WLD,Foundation funding,177
+2019,WLD,Foundation funding,185
+2020,WLD,Foundation funding,225
+2021,WLD,Foundation funding,245
+2022,WLD,Foundation funding,314
+2023,WLD,Foundation funding,362
+2024,WLD,Foundation funding,344
