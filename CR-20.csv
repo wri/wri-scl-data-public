@@ -1,18 +1,15 @@
 year,geo,disagg,value
 2005,WLD,Total,1
-2006,WLD,Total,2
-2009,WLD,Total,2
-2010,WLD,Total,2
-2011,WLD,Total,1
-2012,WLD,Total,3
-2015,WLD,Total,1
-2018,WLD,Total,2
-2020,WLD,Total,1
-2021,WLD,Total,3
-2022,WLD,Total,11
-2023,WLD,Total,4
-2024,WLD,Total,18
-2025,WLD,Total,12
+2006,WLD,Total,1
+2009,WLD,Total,1
+2010,WLD,Total,1
+2012,WLD,Total,1
+2018,WLD,Total,1
+2021,WLD,Total,2
+2022,WLD,Total,10
+2023,WLD,Total,3
+2024,WLD,Total,15
+2025,WLD,Total,10
 2013,WLD,Biochar,1
 2019,WLD,Biochar,1
 2022,WLD,Biochar,1
@@ -27,17 +24,6 @@ year,geo,disagg,value
 2023,WLD,Direct ocean carbon capture and storage,1
 2024,WLD,Direct ocean carbon capture and storage,1
 2025,WLD,Direct ocean carbon capture and storage,2
-2006,WLD,Fossil carbon capture and storage,1
-2009,WLD,Fossil carbon capture and storage,1
-2010,WLD,Fossil carbon capture and storage,1
-2011,WLD,Fossil carbon capture and storage,1
-2012,WLD,Fossil carbon capture and storage,2
-2015,WLD,Fossil carbon capture and storage,1
-2018,WLD,Fossil carbon capture and storage,1
-2020,WLD,Fossil carbon capture and storage,1
-2021,WLD,Fossil carbon capture and storage,1
-2024,WLD,Fossil carbon capture and storage,2
-2025,WLD,Fossil carbon capture and storage,1
 2009,WLD,Bioenergy with carbon capture and storage,1
 2010,WLD,Bioenergy with carbon capture and storage,1
 2012,WLD,Bioenergy with carbon capture and storage,1
@@ -45,10 +31,6 @@ year,geo,disagg,value
 2025,WLD,Bioenergy with carbon capture and storage,1
 2022,WLD,Bio-oil storage,1
 2024,WLD,Bio-oil storage,1
-2022,WLD,Durable wood products,1
-2023,WLD,Durable wood products,1
-2024,WLD,Durable wood products,1
-2025,WLD,Durable wood products,1
 2021,WLD,Mineral products,1
 2022,WLD,Mineral products,3
 2025,WLD,Mineral products,1
