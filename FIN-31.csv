@@ -1,35 +1,111 @@
-year,geo,disagg,value
-2014,WLD,Sustainability,1.2
-2014,WLD,Green,16.8
-2014,WLD,Total,18
-2015,WLD,Green,22.4
-2015,WLD,Social,1.5
-2015,WLD,Total,23.9
-2016,WLD,Sustainability,1.5
-2016,WLD,Green,50.9
-2016,WLD,Social,0.1
-2016,WLD,Total,52.5
-2017,WLD,Sustainability,2.4
-2017,WLD,Green,72.6
-2017,WLD,Social,1.9
-2017,WLD,Total,76.9
-2018,WLD,Sustainability,4.7
-2018,WLD,Green,97.9
-2018,WLD,Social,5.4
-2018,WLD,Total,108
-2019,WLD,Sustainability,19.8
-2019,WLD,Green,163
-2019,WLD,Social,5.8
-2019,WLD,Total,188.6
-2020,WLD,Sustainability,33.5
-2020,WLD,Green,168.5
-2020,WLD,Social,90.9
-2020,WLD,Total,292.9
-2021,WLD,Sustainability,81.1
-2021,WLD,Green,338.5
-2021,WLD,Social,35
-2021,WLD,Total,454.6
-2022,WLD,Sustainability,57
-2022,WLD,Green,263.1
-2022,WLD,Social,27.1
-2022,WLD,Total,347.2
+year,geo,disagg_total,disagg,value
+2014,WLD,All,Total,17
+2015,WLD,All,Total,22
+2016,WLD,All,Total,42
+2017,WLD,All,Total,76
+2018,WLD,All,Total,105
+2019,WLD,All,Total,181
+2020,WLD,All,Total,280
+2021,WLD,All,Total,448
+2022,WLD,All,Total,360
+2023,WLD,All,Total,403
+2024,WLD,All,Total,537
+2025,WLD,All,Total,472
+2014,WLD,Sustainability,Total,0.8
+2016,WLD,Sustainability,Total,1.5
+2017,WLD,Sustainability,Total,2.2
+2018,WLD,Sustainability,Total,4
+2019,WLD,Sustainability,Total,19
+2020,WLD,Sustainability,Total,33
+2021,WLD,Sustainability,Total,79
+2022,WLD,Sustainability,Total,52
+2023,WLD,Sustainability,Total,40
+2024,WLD,Sustainability,Total,109
+2025,WLD,Sustainability,Total,106
+2015,WLD,Social,Total,1.5
+2016,WLD,Social,Total,0.1
+2017,WLD,Social,Total,1.9
+2018,WLD,Social,Total,5.4
+2019,WLD,Social,Total,5.8
+2020,WLD,Social,Total,89
+2021,WLD,Social,Total,34
+2022,WLD,Social,Total,37
+2023,WLD,Social,Total,28
+2024,WLD,Social,Total,85
+2025,WLD,Social,Total,65
+2014,WLD,Green,Total,16
+2015,WLD,Green,Total,21
+2016,WLD,Green,Total,40
+2017,WLD,Green,Total,71
+2018,WLD,Green,Total,95
+2019,WLD,Green,Total,156
+2020,WLD,Green,Total,158
+2021,WLD,Green,Total,335
+2022,WLD,Green,Total,271
+2023,WLD,Green,Total,335
+2024,WLD,Green,Total,342
+2025,WLD,Green,Total,301
+2014,WLD,Sustainability,Financial corporate,0.8
+2016,WLD,Sustainability,Financial corporate,0.8
+2017,WLD,Sustainability,Financial corporate,1.4
+2018,WLD,Sustainability,Financial corporate,3.1
+2019,WLD,Sustainability,Financial corporate,12
+2020,WLD,Sustainability,Financial corporate,17
+2021,WLD,Sustainability,Financial corporate,36
+2022,WLD,Sustainability,Financial corporate,29
+2023,WLD,Sustainability,Financial corporate,17
+2024,WLD,Sustainability,Financial corporate,45
+2025,WLD,Sustainability,Financial corporate,53
+2016,WLD,Sustainability,Non-financial corporate,0.7
+2017,WLD,Sustainability,Non-financial corporate,0.8
+2018,WLD,Sustainability,Non-financial corporate,0.9
+2019,WLD,Sustainability,Non-financial corporate,7.1
+2020,WLD,Sustainability,Non-financial corporate,16
+2021,WLD,Sustainability,Non-financial corporate,44
+2022,WLD,Sustainability,Non-financial corporate,23
+2023,WLD,Sustainability,Non-financial corporate,23
+2024,WLD,Sustainability,Non-financial corporate,64
+2025,WLD,Sustainability,Non-financial corporate,53
+2015,WLD,Social,Financial corporate,1.5
+2016,WLD,Social,Financial corporate,0.1
+2017,WLD,Social,Financial corporate,1.9
+2018,WLD,Social,Financial corporate,5
+2019,WLD,Social,Financial corporate,5.6
+2020,WLD,Social,Financial corporate,48
+2021,WLD,Social,Financial corporate,30
+2022,WLD,Social,Financial corporate,31
+2023,WLD,Social,Financial corporate,26
+2024,WLD,Social,Financial corporate,35
+2025,WLD,Social,Financial corporate,32
+2018,WLD,Social,Non-financial corporate,0.4
+2019,WLD,Social,Non-financial corporate,0.2
+2020,WLD,Social,Non-financial corporate,41
+2021,WLD,Social,Non-financial corporate,3.7
+2022,WLD,Social,Non-financial corporate,5.8
+2023,WLD,Social,Non-financial corporate,2.5
+2024,WLD,Social,Non-financial corporate,35
+2025,WLD,Social,Non-financial corporate,32
+2014,WLD,Green,Financial corporate,5.2
+2015,WLD,Green,Financial corporate,13
+2016,WLD,Green,Financial corporate,22
+2017,WLD,Green,Financial corporate,37
+2018,WLD,Green,Financial corporate,59
+2019,WLD,Green,Financial corporate,79
+2020,WLD,Green,Financial corporate,74
+2021,WLD,Green,Financial corporate,161
+2022,WLD,Green,Financial corporate,144
+2023,WLD,Green,Financial corporate,163
+2024,WLD,Green,Financial corporate,141
+2025,WLD,Green,Financial corporate,150
+2014,WLD,Green,Non-financial corporate,11
+2015,WLD,Green,Non-financial corporate,8.4
+2016,WLD,Green,Non-financial corporate,18
+2017,WLD,Green,Non-financial corporate,34
+2018,WLD,Green,Non-financial corporate,36
+2019,WLD,Green,Non-financial corporate,77
+2020,WLD,Green,Non-financial corporate,84
+2021,WLD,Green,Non-financial corporate,175
+2022,WLD,Green,Non-financial corporate,127
+2023,WLD,Green,Non-financial corporate,172
+2024,WLD,Green,Non-financial corporate,202
+2025,WLD,Green,Non-financial corporate,150
