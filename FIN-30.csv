@@ -1,6 +1,22 @@
-year,geo,value
-2018,WLD,1.04
-2019,WLD,1.98
-2020,WLD,2.4
-2021,WLD,7.43
-2022,WLD,7.44
+year,geo,disagg,value
+2019,WLD,Total,3.7
+2020,WLD,Total,5.9
+2021,WLD,Total,12
+2022,WLD,Total,13
+2023,WLD,Total,14
+2024,WLD,Total,16
+2025,WLD,Total,16
+2019,WLD,Climate specific,1.6
+2020,WLD,Climate specific,2.2
+2021,WLD,Climate specific,4.2
+2022,WLD,Climate specific,4.3
+2023,WLD,Climate specific,4.9
+2024,WLD,Climate specific,4.4
+2025,WLD,Climate specific,5.3
+2019,WLD,Climate relevant,2.2
+2020,WLD,Climate relevant,3.6
+2021,WLD,Climate relevant,7.8
+2022,WLD,Climate relevant,8.8
+2023,WLD,Climate relevant,9
+2024,WLD,Climate relevant,11
+2025,WLD,Climate relevant,11
